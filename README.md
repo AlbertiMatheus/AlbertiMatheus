@@ -28,9 +28,17 @@ Living and working in different countries has given me a truly global mindset an
 
 ---
 
-### 📈 Featured Portfolio Project
+### 🚀 Featured Projects
+# 📊 [Bike Shop Brasil - Strategic Performance & Credit Risk Dashboard](https://github.com/AlbertiMatheus/bike_shop_brasil_analytics)
+An enterprise-grade Business Intelligence and Analytics solution developed in **Power BI** to support executive decision-making, historical data integration, and credit risk mitigation for an international retailer.
 
-* **Bike Shop Brasil - Sales Performance Dashboard:** A full-cycle retail analytics solution. I handled the entire end-to-end process—from consolidating and sanitizing disparate historical datasets in Power Query to modeling a clean star schema and developing custom DAX measures for Year-over-Year (SPLY) trend analysis.
+* **Key Implementations:** Advanced ETL & Historical Data Consolidation (Power Query), Star Schema Modeling, Time Intelligence Measures (Advanced DAX), and Credit Risk Monitoring.
+
+* 🔗 **[Access Live Interactive Dashboard (Web)]**
+
+**https://app.powerbi.com/view?r=eyJrIjoiODE1ZTk0MzctZWFmMC00ZTUxLWJlZmUtMzhiNzJlMzMwMDQ5IiwidCI6ImVkNWM4MDE1LWM0YzUtNGU2Yy04NGU0LWE5OTEwNDg4YTYyMiJ9**
+
+*   | 📂 **[View Repository](https://github.com/AlbertiMatheus/bike_shop_brasil_analytics)**
 
 ---
 
