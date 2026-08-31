@@ -40,6 +40,14 @@ An enterprise-grade Business Intelligence and Analytics solution developed in **
 
 *   | 📂 **[View Repository](https://github.com/AlbertiMatheus/bike_shop_brasil_analytics)**
 
+### 📊 [Capital Partners - Advisory & Payout Intelligence Dashboard](https://github.com/AlbertiMatheus/capital_partners_wealth_management)
+
+An enterprise-grade Business Intelligence and Analytics solution developed in **Power BI**, built to give financial advisors and executive leadership a unified, real-time view of client portfolios, commission performance, capital flows, and scheduled payouts.
+
+* **Key Implementations:** Multi-Source ETL & Fact Table Appending (Power Query), Enterprise Star-Schema Modeling, Custom JSON UI/UX Design System, Advanced DAX & Non-Inverting Variance Analysis.
+* 🔗 [Access Live Interactive Dashboard (Web)](https://app.powerbi.com/view?r=eyJrIjoiZWNmMzI0MDEtNWE3Yy00ZDkzLWE1MzUtNzU3MWYyOTkwMzRkIiwidCI6ImVkNWM4MDE1LWM0YzUtNGU2Yy04NGU0LWE5OTEwNDg4YTYyMiJ9)
+* 📁 [View Repository](https://github.com/AlbertiMatheus/capital_partners_wealth_management)
+
 ---
 
 ### 📬 Let's Connect
